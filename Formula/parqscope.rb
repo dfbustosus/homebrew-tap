@@ -1,7 +1,7 @@
 class Parqscope < Formula
   desc "Visualize, compare, and CI-gate what SQL and dataframe engines actually download from Parquet files over HTTP"
   homepage "https://dfbustosus.github.io/parqscope/"
-  version "0.1.0"
+  version "0.2.1"
   license "Apache-2.0"
 
   livecheck do
@@ -11,23 +11,23 @@ class Parqscope < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/dfbustosus/parqscope/releases/download/v0.1.0/parqscope-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "b11dc49a166e20d6635dc1650ca45103fad2f89f99a7ddf69fe972479e91760b"
+      url "https://github.com/dfbustosus/parqscope/releases/download/v0.2.1/parqscope-v0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "2cb33f256c58c4b5f659a5d5709f17cf9cf1c3978a81771f1d1523e53d155157"
     end
     on_intel do
-      url "https://github.com/dfbustosus/parqscope/releases/download/v0.1.0/parqscope-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "e83cde86013c59004834c1ea73801fa3938aae3330c56e291fe8d33b1ec03ba7"
+      url "https://github.com/dfbustosus/parqscope/releases/download/v0.2.1/parqscope-v0.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "d8ccad630ebbcc3a4a720270b636ae1220106ca1dd4533ea4ee600f683bdfa5f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dfbustosus/parqscope/releases/download/v0.1.0/parqscope-v0.1.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "a947ac47130148b06983c0f6b702e98f46c34b5cdbaae1d08b8d310c829c95d8"
+      url "https://github.com/dfbustosus/parqscope/releases/download/v0.2.1/parqscope-v0.2.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "cdff601f282f5d3f22d36ca9f9d7d29e4eebb52940e3f643522bdac65049819d"
     end
     on_intel do
-      url "https://github.com/dfbustosus/parqscope/releases/download/v0.1.0/parqscope-v0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f3e250b0f4e3505b31180a0e02b67ee1b199b966011f18cff6b7ff984fd1a7be"
+      url "https://github.com/dfbustosus/parqscope/releases/download/v0.2.1/parqscope-v0.2.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "0385079ffa88de66cbc6e08f15e984ff47187ed16c34616daa6912712f2364f2"
     end
   end
 
@@ -38,8 +38,8 @@ class Parqscope < Formula
   def caveats
     <<~EOS
       Try parqscope immediately (no external query engine required):
-        parqscope demo --card demo.svg
         parqscope demo --ui
+        parqscope demo --card demo.svg
         parqscope doctor
     EOS
   end
