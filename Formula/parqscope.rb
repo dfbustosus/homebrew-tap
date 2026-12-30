@@ -1,7 +1,7 @@
 class Parqscope < Formula
   desc "Visualize, compare, and CI-gate what SQL and dataframe engines actually download from Parquet files over HTTP"
   homepage "https://dfbustosus.github.io/parqscope/"
-  version "0.2.1"
+  version "0.2.2"
   license "Apache-2.0"
 
   livecheck do
@@ -11,23 +11,23 @@ class Parqscope < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/dfbustosus/parqscope/releases/download/v0.2.1/parqscope-v0.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "2cb33f256c58c4b5f659a5d5709f17cf9cf1c3978a81771f1d1523e53d155157"
+      url "https://github.com/dfbustosus/parqscope/releases/download/v0.2.2/parqscope-v0.2.2-aarch64-apple-darwin.tar.gz"
+      sha256 "a439877574af27319e01210c82a4a4c559d65c58dceaf411aef2ad857088dd10"
     end
     on_intel do
-      url "https://github.com/dfbustosus/parqscope/releases/download/v0.2.1/parqscope-v0.2.1-x86_64-apple-darwin.tar.gz"
-      sha256 "d8ccad630ebbcc3a4a720270b636ae1220106ca1dd4533ea4ee600f683bdfa5f"
+      url "https://github.com/dfbustosus/parqscope/releases/download/v0.2.2/parqscope-v0.2.2-x86_64-apple-darwin.tar.gz"
+      sha256 "8819f36a35c4a9fc5b9c95fa5160a0c40e5d0a6fa4f28c5cc44f5fa371906b36"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dfbustosus/parqscope/releases/download/v0.2.1/parqscope-v0.2.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "cdff601f282f5d3f22d36ca9f9d7d29e4eebb52940e3f643522bdac65049819d"
+      url "https://github.com/dfbustosus/parqscope/releases/download/v0.2.2/parqscope-v0.2.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "c70088d76723ff38483026d906ea17b76f3041b3ce07167239764a9624bf94bf"
     end
     on_intel do
-      url "https://github.com/dfbustosus/parqscope/releases/download/v0.2.1/parqscope-v0.2.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "0385079ffa88de66cbc6e08f15e984ff47187ed16c34616daa6912712f2364f2"
+      url "https://github.com/dfbustosus/parqscope/releases/download/v0.2.2/parqscope-v0.2.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "34f01c982d8ca902d7a2e3c1021b03a775385f54158456bb1d71925898e332a1"
     end
   end
 
