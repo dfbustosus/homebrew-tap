@@ -1,9 +1,9 @@
 class Llmrace < Formula
   desc "Race LLM providers head-to-head in your terminal: latency, TTFB, tokens/s, p95 and cost"
   homepage "https://github.com/dfbustosus/llmrace"
-  url "https://github.com/dfbustosus/llmrace/releases/download/v1.59.0/llmrace-v1.59.0-aarch64-apple-darwin.tar.gz"
-  version "1.59.0"
-  sha256 "f05e0309288b805b2fea6aaa81ee34853795e12e535055c1680f0a41c84243fc"
+  url "https://github.com/dfbustosus/llmrace/releases/download/v1.60.0/llmrace-v1.60.0-aarch64-apple-darwin.tar.gz"
+  version "1.60.0"
+  sha256 "491b409c73e14ad40e5be258b4167c6ec6742271f263d1b67202e19929ddae1c"
 
   livecheck do
     url :stable
@@ -11,13 +11,13 @@ class Llmrace < Formula
   end
 
   on_intel do
-    url "https://github.com/dfbustosus/llmrace/releases/download/v1.59.0/llmrace-v1.59.0-x86_64-apple-darwin.tar.gz"
-    sha256 "21d63970e081c463b44a06d54e7e95f9a4114f7649c69e9507c58eb42bce6aea"
+    url "https://github.com/dfbustosus/llmrace/releases/download/v1.60.0/llmrace-v1.60.0-x86_64-apple-darwin.tar.gz"
+    sha256 "9019b70874f1ed04bad551dafba6885cebc4bbce86102f31c5c9934c3a3c7279"
   end
 
   on_linux do
-    url "https://github.com/dfbustosus/llmrace/releases/download/v1.59.0/llmrace-v1.59.0-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "5d19c40fcf2103b34aa215719cd768d8828895463711ac73c88a8f34537a503f"
+    url "https://github.com/dfbustosus/llmrace/releases/download/v1.60.0/llmrace-v1.60.0-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "78f18cba6089a8c84d4e3b5cfd6c84e96cb87d9c9277e79cc6d560cf7dbe3788"
   end
 
   def install
