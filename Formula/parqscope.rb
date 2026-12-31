@@ -1,7 +1,7 @@
 class Parqscope < Formula
-  desc "Visualize, compare, and CI-gate what SQL and dataframe engines actually download from Parquet files over HTTP"
+  desc "See and cut the bytes SQL engines download from Parquet files"
   homepage "https://dfbustosus.github.io/parqscope/"
-  version "0.3.1"
+  version "0.3.2"
   license "Apache-2.0"
 
   livecheck do
@@ -11,23 +11,23 @@ class Parqscope < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/dfbustosus/parqscope/releases/download/v0.3.1/parqscope-v0.3.1-aarch64-apple-darwin.tar.gz"
-      sha256 "f1108b79462607034c45f154ceff9dce1062962d5d9244b3283d219ce2d58e18"
+      url "https://github.com/dfbustosus/parqscope/releases/download/v0.3.2/parqscope-v0.3.2-aarch64-apple-darwin.tar.gz"
+      sha256 "9854fa35b9a43c7906db62e618aed56055c7e3a379839279ca9cbccfee7f3182"
     end
     on_intel do
-      url "https://github.com/dfbustosus/parqscope/releases/download/v0.3.1/parqscope-v0.3.1-x86_64-apple-darwin.tar.gz"
-      sha256 "55b797800c0ab139031de24ced3a0d009af7d3e194472b979ce890a68cba525b"
+      url "https://github.com/dfbustosus/parqscope/releases/download/v0.3.2/parqscope-v0.3.2-x86_64-apple-darwin.tar.gz"
+      sha256 "6ccf7083cb5602c2ceb44b33920292fea05177d7e4d2c76a33f0f10ab481304c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dfbustosus/parqscope/releases/download/v0.3.1/parqscope-v0.3.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "832e77fb39fddb6bb9d869f4b57842ee64a195e8985cf79d78a036c49ea92ab4"
+      url "https://github.com/dfbustosus/parqscope/releases/download/v0.3.2/parqscope-v0.3.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "ee61c79df76060c54e744439ca471b874628400bfbcfd4857170bed9ee6c68ca"
     end
     on_intel do
-      url "https://github.com/dfbustosus/parqscope/releases/download/v0.3.1/parqscope-v0.3.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "415cc4740e741768f9c8b4420186ca1d5c5e748477454c49d6a76dd5ae53e818"
+      url "https://github.com/dfbustosus/parqscope/releases/download/v0.3.2/parqscope-v0.3.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ee93ee2ab5cc0e782dd6f78ede350d5f05e53ace06019bd228405228f72826d8"
     end
   end
 
