@@ -1,7 +1,7 @@
 class Parqscope < Formula
   desc "See and cut the bytes SQL engines download from Parquet files"
   homepage "https://dfbustosus.github.io/parqscope/"
-  version "0.3.2"
+  version "0.4.0"
   license "Apache-2.0"
 
   livecheck do
@@ -11,23 +11,23 @@ class Parqscope < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/dfbustosus/parqscope/releases/download/v0.3.2/parqscope-v0.3.2-aarch64-apple-darwin.tar.gz"
-      sha256 "9854fa35b9a43c7906db62e618aed56055c7e3a379839279ca9cbccfee7f3182"
+      url "https://github.com/dfbustosus/parqscope/releases/download/v0.4.0/parqscope-v0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "c83902a2964421d11a623091a92b5b6dd6cd9a5f2611dd099d98688f71a17d4d"
     end
     on_intel do
-      url "https://github.com/dfbustosus/parqscope/releases/download/v0.3.2/parqscope-v0.3.2-x86_64-apple-darwin.tar.gz"
-      sha256 "6ccf7083cb5602c2ceb44b33920292fea05177d7e4d2c76a33f0f10ab481304c"
+      url "https://github.com/dfbustosus/parqscope/releases/download/v0.4.0/parqscope-v0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "0ec08a1ecebfd75fb0c3189dcf28bcaf219fadc3df877912bae320fcf77524f4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dfbustosus/parqscope/releases/download/v0.3.2/parqscope-v0.3.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "ee61c79df76060c54e744439ca471b874628400bfbcfd4857170bed9ee6c68ca"
+      url "https://github.com/dfbustosus/parqscope/releases/download/v0.4.0/parqscope-v0.4.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "17f34cff6f9db4cff03c7c6fdc6fa330bdd0f52fa0fd0fae084e320bdc8a6930"
     end
     on_intel do
-      url "https://github.com/dfbustosus/parqscope/releases/download/v0.3.2/parqscope-v0.3.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ee93ee2ab5cc0e782dd6f78ede350d5f05e53ace06019bd228405228f72826d8"
+      url "https://github.com/dfbustosus/parqscope/releases/download/v0.4.0/parqscope-v0.4.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "cb1242e78dc3dc48e2f2772346a6f0562ec0257e5dd9c6c458f8d224166a66dc"
     end
   end
 
